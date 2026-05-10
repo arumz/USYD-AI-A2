@@ -1,7 +1,0 @@
-numpy
-pandas
-matplotlib
-yfinance
-scikit-learn
-jupyter
-ipykernel
