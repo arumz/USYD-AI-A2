@@ -1,0 +1,20 @@
+# Project-specific
+A2.pdf
+A2_Sample_Solution.ipynb
+handoff.md
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Claude
+.claude/
